@@ -1,0 +1,3 @@
+A digital will vault where the owner encrypts secrets **in the browser**, the server stores only ciphertext plus one half of the key, and a scheduled check-in system decides when the second half may be released to a beneficiary.
+
+This is a **learning project**. The goal is to learn core Spring Boot concepts by building something real, so the backend is **Spring Boot**, the frontend is a tiny static page, and every phase adds a few new Spring ideas.

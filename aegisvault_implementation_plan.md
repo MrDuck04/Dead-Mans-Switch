@@ -1,4 +1,4 @@
-# AegisVault: Zero-Knowledge Dead Man's Switch (Spring Boot Learning Project)
+# DuckVault: Zero-Knowledge Dead Man's Switch (Spring Boot Learning Project)
 
 A digital will vault where the owner encrypts secrets **in the browser**, the server stores only ciphertext plus one half of the key, and a scheduled check-in system decides when the second half may be released to a beneficiary.
 
